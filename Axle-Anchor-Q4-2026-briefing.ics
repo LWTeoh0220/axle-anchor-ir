@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Axle & Anchor//IR//EN
+BEGIN:VEVENT
+UID:aa-q4-2026-briefing@lwteoh0220.github.io
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T011000Z
+DTEND:20261218T012500Z
+SUMMARY:Axle & Anchor Q4 2026 Investor Briefing
+LOCATION:Taipei
+DESCRIPTION:Slides\, earnings release and data: https://lwteoh0220.github.io/axle-anchor-ir/
+URL:https://lwteoh0220.github.io/axle-anchor-ir/
+END:VEVENT
+END:VCALENDAR
